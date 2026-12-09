@@ -1,0 +1,14 @@
+[project]
+name = "timerforge-cli"
+version = "0.1.0"
+description = "Render systemd units from INI job specs."
+authors = [{ name = "Hannah Ellis" }]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+timerforge = "timerforge:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+py-modules = ["timerforge"]
